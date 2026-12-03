@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="冷知识便签：把感兴趣的小知识，记成一张张能随手翻看的便签。每篇约一百字，不定期更新。">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>冷知识便签 · 把好奇心贴在这里</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#notes">跳到便签墙</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="冷知识便签首页"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>冷知识便签<small>CURIOSITY NOTES</small></span></a>
+      <span class="header-caption"><span class="status-dot"></span> 不定期，攒一点好奇</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>日常里的小发现</span><span class="eyebrow-line"></span> A LITTLE MORE CURIOUS</p>
+          <h1 id="hero-title">把好奇心，<br><span class="title-mark">贴在这里。</span><svg class="title-spark" viewBox="0 0 50 54" aria-hidden="true"><path d="m25 4-4 14M45 19l-14 7M39 45 28 35M5 34l12-5"/></svg></h1>
+          <p class="hero-description">偶然看到，觉得有趣，就记下来。<br>每次一百字，留住一个值得琢磨的小知识。</p>
+          <a class="wall-link" href="#notes">翻翻我的便签 <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="back-paper"></div>
+          <div class="hero-note"><span class="tape"></span><div class="note-scribble">NOTE TO SELF</div><p>世界很大，<br>今天多懂<br><em>一点点。</em></p><span class="hero-note-bottom">一百字，也能装下一个小发现。</span><svg class="note-flower" viewBox="0 0 80 80"><path d="M40 29C20 1 4 28 28 40 0 56 23 78 40 52 54 80 80 56 53 40 80 25 55 2 40 29Z"/><circle cx="40" cy="40" r="7"/></svg></div>
+          <span class="handwritten">给好奇心留个位置<svg viewBox="0 0 110 45"><path d="M4 8c28 26 64 26 93 5m-17-1 18-1-4 17"/></svg></span>
+        </div>
+      </section>
+
+      <section class="wall" id="notes" aria-labelledby="wall-title">
+        <div class="wall-heading"><div class="wall-title-group"><span class="section-label">THE NOTEBOARD</span><h2 id="wall-title">便签墙 <span class="note-total">{{COUNT}}</span></h2></div><span class="wall-hint"><span aria-hidden="true">✳</span> 小知识，慢慢收集</span></div>
+        <div class="wall-tools">
+          <div class="filters" role="group" aria-label="按标签筛选"><button type="button" class="filter active" data-filter="" aria-pressed="true">全部便签</button>{{TAG_FILTERS}}</div>
+          <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="sr-only">搜索便签</span><input type="search" id="search" placeholder="找找感兴趣的词…" autocomplete="off"></label>
+        </div>
+        <p class="search-status sr-only" id="search-status" aria-live="polite" aria-atomic="true"></p>
+        <div class="notes-grid">{{NOTE_CARDS}}</div>
+        <div class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>这张便签还没贴上来</h3><p>换一个词，或看看全部便签。</p><button type="button" id="reset-search">查看全部便签 <span aria-hidden="true">↗</span></button></div>
+        <div class="wall-ending"><span class="ending-line"></span><p>先记下这些，<span>下次好奇再来。</span></p><span class="ending-line"></span></div>
+      </section>
+    </main>
+    <footer><span>冷知识便签 <span class="footer-dot">·</span> 好奇不必很宏大</span><span>最近整理 {{UPDATED}}</span></footer>
+  </div>
+</body>
+</html>
