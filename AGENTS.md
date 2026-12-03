@@ -14,5 +14,6 @@
 ## 网页维护
 
 - 网页内容从 README 自动生成，修改便签后运行 `python3 scripts/build.py` 检查结果，不另写一份正文。
-- `site/` 保存页面模板、样式和脚本；`scripts/build.py` 仅使用 Python 标准库，将可公开的网页生成到 `_site/`。不得把整个私有仓库发布到网页目录。
-- GitHub Actions 每次推送构建网页，只有仓库变量 `PAGES_ENABLED=true` 时才部署。当前套餐不支持私有仓库的 Pages，发布尚待选择方案；不得擅自将原仓库改为公开。
+- `site/` 保存页面模板、样式和脚本；`scripts/build.py` 仅使用 Python 标准库，将网页生成到 `_site/`。只发布此目录的构建产物。
+- 用户已明确选择将本仓库公开，直接使用本仓库的 GitHub Pages，不另建发布仓库。
+- GitHub Actions 每次推送构建网页，仓库变量 `PAGES_ENABLED=true` 时自动部署到 https://code92007.github.io/daily-curiosities/ 。追加笔记后提交并推送，检查构建与发布成功。

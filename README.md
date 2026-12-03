@@ -4,6 +4,8 @@
 
 **每篇约 100 字 · 用自己的话写 · 不定期追加**
 
+[打开网页便签墙 ↗](https://code92007.github.io/daily-curiosities/)
+
 ## 便签墙
 
 ### 🟨 002｜少睡觉，肠道也可能跟着受累
@@ -53,4 +55,6 @@
 
 本地预览：运行 `python3 scripts/build.py`，然后运行 `python3 -m http.server 8000 --directory _site`，访问 `http://localhost:8000`。
 
-每次推送都会通过 GitHub Actions 生成网页。当前账号套餐不支持私有仓库的 GitHub Pages，尚未启用公开发布；网页构建产物和源码保存在私有仓库中。若以后升级到支持的套餐，启用 Pages（GitHub Actions 来源），再将仓库变量 `PAGES_ENABLED` 设为 `true` 即可自动发布。GitHub Pages 的网页可见性与仓库可见性不同。
+仓库与网页均公开。每次推送都会通过 GitHub Actions 从本页生成并发布网页，无需重复编辑网站内容。
+
+Pages 使用 GitHub Actions 作为发布来源，仓库变量 `PAGES_ENABLED=true` 控制自动部署；关闭该变量可暂停后续部署。
